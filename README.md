@@ -1,5 +1,12 @@
 # Codex Native Agent Hub
 
+> [!IMPORTANT]
+> **NAH 已停止维护 · No longer maintained**
+>
+> 我发现，[T3 Code](https://github.com/pingdotgg/t3code) 已经能实现我在 NAH 中用到的全部功能，所以我决定不再更新和维护 NAH。感谢大家一直以来的使用和反馈！
+>
+> [T3 Code](https://github.com/pingdotgg/t3code) now does everything I used NAH for, so I’ve stopped developing and maintaining NAH. Thanks to everyone who tried it and shared feedback!
+
 A unified Codex MCP bridge and local panel for Gemini / Antigravity, Claude Code, and DeepSeek Harness, with isolated worktrees and live task progress.
 
 在 Codex 右侧完成模型接入、任务委派、进度查看与变更检查。三种模型分别使用自己的原生编码运行环境，连接配置和 API Key 独立保存。
@@ -153,4 +160,4 @@ worktree 用于隔离代码变更，不是操作系统沙箱；仅对你授权�
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 - [Codex MCP](https://developers.openai.com/codex/mcp/)
 
-本项目从 [codex-gemini-antigravity](https://github.com/sdpd2333/codex-gemini-antigravity) 的本地面板与 MCP 桥接方案扩展而来，以独立仓库维护。项目代码采用 [MIT License](LICENSE)；第三方 SDK 及运行组件按各自条款分发。Markdown 解析器及其内含依赖的许可见 [第三方许可](vendor/markdown-it-LICENSE.txt)。
+本项目从 [codex-gemini-antigravity](https://github.com/sdpd2333/codex-gemini-antigravity) 的本地面板与 MCP 桥接方案扩展而来。项目代码采用 [MIT License](LICENSE)；第三方 SDK 及运行组件按各自条款分发。Markdown 解析器及其内含依赖的许可见 [第三方许可](vendor/markdown-it-LICENSE.txt)。
